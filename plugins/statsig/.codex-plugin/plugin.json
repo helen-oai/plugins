@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "Statsig",
     "shortDescription": "Connect to Statsig and use bundled Statsig workflows",
-    "longDescription": "Bring your Statsig workspace into ChatGPT and Codex. Product builders can explore, manage, and create Statsig experiments, feature gates, dynamic configs, metrics, dashboards, and more directly in conversations.\n\nAsk things like:\n“Move this experiment to 50% rollout.”\n“Turn on this feature gate for all users.”\n“Show me which dynamic configs changed this week.”\n\"Explain how the DAU metric is defined.”\n“Create a Statsig dashboard for checkout latency.”\n\nThe plugin includes public Statsig skills for inspecting and managing Statsig entities through the Statsig MCP, creating dashboards, and drafting cloud metrics. The app connects through Statsig’s MCP server and honors your existing Statsig permissions, so you only see and change what you’re authorized to access—across projects, environments, and teams.",
+    "longDescription": "Bring your Statsig workspace into ChatGPT. Product builders can explore, manage, and create Statsig experiments, feature gates, dynamic configs, metrics, dashboards, and more directly in conversations.\n\nAsk things like:\n“Move this experiment to 50% rollout.”\n“Turn on this feature gate for all users.”\n“Show me which dynamic configs changed this week.”\n\"Explain how the DAU metric is defined.”\n“Create a Statsig dashboard for checkout latency.”\n\nThe plugin includes public Statsig skills for inspecting and managing Statsig entities through the Statsig MCP, creating dashboards, and drafting cloud metrics. The app connects through Statsig’s MCP server and honors your existing Statsig permissions, so you only see and change what you’re authorized to access—across projects, environments, and teams.",
     "developerName": "Statsig, LLC",
     "category": "Productivity",
     "capabilities": [
@@ -31,7 +31,7 @@
     "websiteURL": "https://statsig.com",
     "privacyPolicyURL": "https://www.statsig.com/privacy",
     "termsOfServiceURL": "https://www.statsig.com/enterprise-terms",
-    "defaultPrompt": "Use Statsig to inspect an experiment, explain a metric, or build a dashboard for a rollout I am monitoring.",
+    "defaultPrompt": "Analyze the results of my Statsig experiment shorter_blog_titles",
     "screenshots": []
   }
 }
